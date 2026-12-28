@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Health Medicine — Dawaiyan Aur Sehat Ki Cheezein Online Order</title>
+<meta name="description" content="Health Medicine: dawaiyan aur sehat ki cheezein ghar baithe order karein. Vitamins, first aid, BP/sugar devices, baby care — sample pharmacy store.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f2f8f5;color:#17352a;line-height:1.55}
+header{background:#075c40;color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:9}
+.logo{font-weight:900;font-size:21px}.logo span{color:#8ff0c8}nav a{color:#fff;text-decoration:none;margin-left:16px;font-weight:700}.cartbtn{background:#fff;color:#075c40;border:0;border-radius:999px;padding:9px 16px;font-weight:900;cursor:pointer}
+.wrap{max-width:1140px;margin:auto;padding:22px 16px 50px}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;background:linear-gradient(135deg,#075c40,#0b8a5f 60%,#14b8a6);color:#fff;border-radius:22px;padding:36px 30px}
+.hero h1{margin:0 0 12px;font-size:clamp(27px,4.6vw,43px);line-height:1.18}.hero p{font-size:18px}.hero img{width:100%;height:320px;object-fit:cover;border-radius:16px;border:3px solid #ffffff66}
+.badge{display:inline-block;background:#ffffff26;border:1px solid #ffffff55;padding:5px 12px;border-radius:999px;font-weight:700;margin:0 6px 8px 0}
+section{background:#fff;border-radius:20px;padding:26px;margin:20px 0;box-shadow:0 6px 22px #075c4014}h2{margin-top:0;color:#075c40;font-size:28px}
+.filters{margin-bottom:16px}.filters button{background:#e6f4ee;color:#075c40;margin:0 8px 8px 0}.filters button.active{background:#075c40;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{border:1px solid #dcebe3;border-radius:16px;overflow:hidden;background:#fff}.card img{width:100%;height:170px;object-fit:cover;display:block}.card div{padding:16px}.card h3{margin:0 0 6px}.card p{color:#4d665b;margin:0 0 10px}
+.price{font-size:22px;font-weight:900;color:#075c40}.sample{background:#ffe3e3;color:#8c1d18;font-weight:900;border-radius:8px;padding:3px 9px;font-size:12px}.cat{background:#e6f4ee;color:#075c40;font-weight:800;border-radius:8px;padding:3px 9px;font-size:12px}
+button{border:0;border-radius:11px;padding:12px 18px;font:inherit;font-weight:900;cursor:pointer;background:#0b8a5f;color:#fff}.wa{background:#25d366;color:#08351f}.grey{background:#e8f0ec;color:#17352a}.small{padding:6px 11px;font-size:13px}
+.note{background:#fff8dd;border:1px solid #ecd27a;border-radius:13px;padding:15px 17px;margin:18px 0;font-weight:650}
+.alert{background:#fdecea;border:2px solid #e5736b;color:#7a1a12;border-radius:14px;padding:16px 18px;margin:18px 0;font-weight:700}
+.tips{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.tip{background:#eef8f3;border:1px solid #cdeadd;border-radius:15px;padding:18px}.tip b{font-size:24px;display:block}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{font-weight:800;font-size:14px}input,select,textarea{width:100%;padding:12px;border:1px solid #b9d6c8;border-radius:11px;font:inherit;margin-top:5px}.full{grid-column:1/-1}
+#cartItems li{margin:8px 0}footer{text-align:center;color:#5f7a6e;padding:24px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.tips{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1fr}}
+@media(max-width:560px){.grid,.form{grid-template-columns:1fr}nav a{margin:0 12px 0 0}.hero{padding:26px 20px}}
+</style>
+</head>
+<body>
+<header><div class="logo">💊 Health <span>Medicine</span></div><nav><a href="#products">Products</a><a href="#prescription">Prescription</a><a href="#tips">Health Tips</a><a href="#order">Order</a></nav><button class="cartbtn" id="cartBtn">🛒 Cart (<span id="cartCount">0</span>)</button></header>
+<main class="wrap">
+<div class="hero"><div><h1>Health Medicine — dawaiyan aur sehat ki cheezein ghar baithe order karein</h1><p>Bukhar/dard, khansi/zukam, vitamins, first aid, BP/sugar devices, baby care aur personal care — sab ek jagah, asaan Roman Urdu mein.</p><span class="badge">🌡️ Fever / Pain</span><span class="badge">🤧 Cough / Cold</span><span class="badge">💊 Vitamins</span><span class="badge">🩺 BP / Sugar Devices</span><p><a href="#products"><button class="grey">Products Dekhein</button></a> <a href="#order"><button class="wa">Order Karein</button></a></p></div><img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80" alt="Pharmacy and health products"></div>
+<div class="alert">⚠️ Zaroori Note: Ye sample website hai aur tamam prices <b>SAMPLE</b> hain. Dawai hamesha doctor ke mashware se lein — yahan koi dosage (khuraak) ya ilaaj ki guarantee nahi di jati. Emergency ki surat mein foran qareebi hospital jayein.</div>
+<section id="products"><h2>💊 Products <span class="sample">SAMPLE PRICES</span></h2>
+<div class="filters" id="filters"></div><div class="grid" id="prodGrid"></div>
+<div class="note">🚚 Delivery (SAMPLE): Sheher ke andar aam tor par usi din ya agle din delivery hoti hai, delivery charges area ke hisaab se confirm honge. Asal timing aur charges order confirm karte waqt bataye jayenge.</div></section>
+<section id="cart"><h2>🛒 Aap Ka Cart</h2><ul id="cartItems"></ul><p id="cartEmpty">Cart khaali hai. Upar products mein se kuch Add to Cart karein.</p><p style="font-size:19px"><b>Total (SAMPLE): <span id="cartTotal">Rs 0</span></b></p><button id="checkoutBtn">Order Form Par Jayein</button></section>
+<section id="prescription"><h2>📋 Prescription (Doctor Ki Parchi)</h2>
+<p><b>Prescription wali dawai doctor ki parchi ke baghair nahi di jati.</b> Kuch dawaiyan sirf doctor ke likhne par hi milti hain — ye aap ki hifazat ke liye hai.</p>
+<div class="tips" style="grid-template-columns:repeat(3,1fr)">
+<div class="tip"><b>1️⃣</b><h3>Parchi Ki Photo</h3><p>Doctor ki parchi ki saaf photo lein jis mein dawai ka naam aur doctor ka naam parha ja sake.</p></div>
+<div class="tip"><b>2️⃣</b><h3>Photo Bhejein</h3><p>Order karte waqt parchi ki photo bhejein (asal website mein WhatsApp par). Yahan sample notice aayega.</p></div>
+<div class="tip"><b>3️⃣</b><h3>Tasdeeq Ke Baad Delivery</h3><p>Pharmacist parchi check karke order confirm karega, phir dawai ghar pohchayi jayegi.</p></div></div>
+<p style="margin-top:16px"><button class="wa" id="rxBtn">📷 Parchi Ki Photo Bhejein (Sample)</button></p></section>
+<section><h2>🔐 Dawai Ki Hifazat</h2><div class="tips">
+<div class="tip"><b>👨‍⚕️</b><h3>Doctor Ke Mashware Se</h3><p>Dawai hamesha doctor ke mashware se lein, khud se ilaaj na karein.</p></div>
+<div class="tip"><b>📅</b><h3>Expiry Check Karein</h3><p>Dawai lene se pehle expiry date lazmi dekhein, expired dawai istemal na karein.</p></div>
+<div class="tip"><b>🧒</b><h3>Bachon Se Door</h3><p>Tamam dawaiyan bachon ki pohch se door, band jagah par rakhein.</p></div>
+<div class="tip"><b>🚑</b><h3>Emergency = Hospital</h3><p>Shadeed takleef, saans ki mushkil ya behoshi mein foran hospital jayein, intezar na karein.</p></div></div></section>
+<section id="tips"><h2>🌿 Aam Health Tips</h2><div class="tips">
+<div class="tip"><b>💧</b><h3>Pani Zyada Piyein</h3><p>Rozana kafi pani piyein, khaas tor par garmiyon mein.</p></div>
+<div class="tip"><b>😴</b><h3>Poori Neend</h3><p>Roz 7–8 ghantay ki neend sehat ke liye zaroori hai.</p></div>
+<div class="tip"><b>🚶</b><h3>Roz Walk</h3><p>Rozana 30 minute ki walk dil aur jism dono ke liye mufeed hai.</p></div>
+<div class="tip"><b>🧼</b><h3>Haath Dhoyein</h3><p>Khana khane se pehle aur bahar se aakar sabun se haath dhoyein.</p></div></div></section>
+<section id="order"><h2>📩 Order Form</h2><p>Form bhar dein — ye sample form hai, data kahin send nahi hota. WhatsApp button dabane par sample notice aayega.</p>
+<form id="orderForm" class="form">
+<label>Aap Ka Naam *<input id="oName" required placeholder="e.g. Ahmed Khan"></label>
+<label>Mobile Number *<input id="oMobile" required placeholder="e.g. 03xx-xxxxxxx"></label>
+<label class="full">Ghar Ka Address *<textarea id="oAddr" rows="2" required placeholder="House, street, area, sheher"></textarea></label>
+<label class="full">Note (agar prescription hai to likhein)<input id="oNote" placeholder="e.g. Doctor ki parchi hai, photo bhej doon ga"></label>
+<div class="full"><button type="submit">Order Submit Karein</button> <button type="button" class="wa" id="waBtn">💬 WhatsApp Par Order Karein</button></div>
+</form><p id="orderDone" style="display:none;font-weight:800;color:#075c40"></p></section>
+</main>
+<footer>Health Medicine — dawaiyan aur sehat ki cheezein ghar baithe order karein.<br>Sample website: tamam prices SAMPLE hain. Dawai doctor ke mashware se lein.</footer>
+<script>
+var FALLBACK='https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=800&q=80';
+var IMG=function(id){return 'https://images.unsplash.com/'+id+'?auto=format&fit=crop&w=800&q=80'};
+var products=[
+{name:'🌡️ Fever / Pain Relief (Generic)',cat:'Fever & Pain',price:250,desc:'Bukhar aur dard ke liye aam dawaiyan. Istemal se pehle doctor/pharmacist se mashwara karein.',img:IMG('photo-1584308666744-24d5c474f2ae')},
+{name:'🤧 Cough & Cold Care',cat:'Cough & Cold',price:350,desc:'Khansi aur zukam ke liye syrup aur lozenges waghera. Doctor ke mashware se lein.',img:IMG('photo-1471864190281-a93a3070b6de')},
+{name:'💊 Multivitamins',cat:'Vitamins',price:1200,desc:'Rozana ki ghizai kami poori karne ke liye multivitamin tablets.',img:IMG('photo-1607619056574-7b8d3ee536b2')},
+{name:'🍊 Vitamin C',cat:'Vitamins',price:650,desc:'Vitamin C ki goliyan — aam sehat aur immunity support ke liye.',img:IMG('photo-1550572017-edd951b55104')},
+{name:'🩹 First Aid Kit',cat:'First Aid',price:950,desc:'Bandage, cotton, antiseptic aur zaroori cheezon wala ghar ka first aid box.',img:IMG('photo-1603398938378-e54eab446dde')},
+{name:'🧴 Antiseptic Solution',cat:'First Aid',price:280,desc:'Zakham saaf karne ke liye antiseptic — hidayat parh kar istemal karein.',img:IMG('photo-1584362917165-526a968579e8')},
+{name:'🩺 BP Monitor (Digital)',cat:'Devices',price:6500,desc:'Ghar par blood pressure check karne ki digital machine.',img:IMG('photo-1615486511484-92e172cc4fe0')},
+{name:'🩸 Sugar Test Kit (Glucometer)',cat:'Devices',price:4500,desc:'Khoon mein sugar check karne ki machine strips ke saath.',img:IMG('photo-1579165463985-11598e5eb2b3')},
+{name:'🌡️ Digital Thermometer',cat:'Devices',price:550,desc:'Bukhar check karne ka digital thermometer.',img:IMG('photo-1584515933487-779824d29309')},
+{name:'👶 Baby Care Set',cat:'Baby Care',price:850,desc:'Bachay ke liye naram shampoo, lotion aur wipes ka set.',img:IMG('photo-1519689680058-324335c77eba')},
+{name:'🍼 Baby Feeding Bottle',cat:'Baby Care',price:450,desc:'BPA-free feeding bottle, saaf karna asaan.',img:IMG('photo-1522771930-78848d9293e8')},
+{name:'🧼 Personal Care Kit',cat:'Personal Care',price:700,desc:'Sabun, shampoo, toothpaste aur rozana istemal ki cheezein.',img:IMG('photo-1556228720-195a672e8a03')}];
+var cart=[],filter='All';
+var cats=['All','Fever & Pain','Cough & Cold','Vitamins','First Aid','Devices','Baby Care','Personal Care'];
+function fmt(n){return 'Rs '+n.toLocaleString('en-PK')}
+function renderFilters(){document.getElementById('filters').innerHTML=cats.map(function(c){return '<button data-f="'+c+'" class="'+(filter===c?'active':'')+'">'+(c==='All'?'Sab (All)':c)+'</button>'}).join('');}
+function render(){
+ renderFilters();
+ var list=products.map(function(p,i){return{p:p,i:i}}).filter(function(x){return filter==='All'||x.p.cat===filter});
+ document.getElementById('prodGrid').innerHTML=list.map(function(x){return '<div class="card"><img src="'+x.p.img+'" alt="'+x.p.name+'" loading="lazy" onerror="this.onerror=null;this.src=\''+FALLBACK+'\'"><div><span class="cat">'+x.p.cat+'</span> <span class="sample">SAMPLE PRICE</span><h3>'+x.p.name+'</h3><p>'+x.p.desc+'</p><div class="price">'+fmt(x.p.price)+'</div><p style="margin:8px 0 0"><button onclick="addCart('+x.i+')">🛒 Add to Cart</button></p></div></div>'}).join('');}
+document.getElementById('filters').addEventListener('click',function(e){if(e.target.tagName!=='BUTTON')return;filter=e.target.getAttribute('data-f');render();});
+function renderCart(){
+ document.getElementById('cartCount').textContent=cart.length;
+ document.getElementById('cartEmpty').style.display=cart.length?'none':'block';
+ document.getElementById('cartItems').innerHTML=cart.map(function(p,i){return '<li><b>'+p.name+'</b> — '+fmt(p.price)+' (SAMPLE) <button class="small grey" onclick="removeCart('+i+')">Remove</button></li>'}).join('');
+ document.getElementById('cartTotal').textContent=fmt(cart.reduce(function(a,p){return a+p.price},0));}
+window.addCart=function(i){cart.push(products[i]);renderCart();document.getElementById('cart').scrollIntoView({behavior:'smooth'});};
+window.removeCart=function(i){cart.splice(i,1);renderCart();};
+document.getElementById('cartBtn').onclick=function(){document.getElementById('cart').scrollIntoView({behavior:'smooth'})};
+document.getElementById('checkoutBtn').onclick=function(){document.getElementById('order').scrollIntoView({behavior:'smooth'})};
+function sampleAlert(){alert('SAMPLE NOTICE: Ye sample website hai, is liye WhatsApp chat nahi khulegi aur koi number yahan nahi diya gaya. Asal website mein yahan aap ka apna WhatsApp number lagaya jayega, jahan parchi ki photo bhi bheji ja sakegi.');}
+document.getElementById('waBtn').onclick=sampleAlert;
+document.getElementById('rxBtn').onclick=sampleAlert;
+document.getElementById('orderForm').onsubmit=function(e){e.preventDefault();
+ var n=document.getElementById('oName').value.trim(),m=document.getElementById('oMobile').value.trim(),a=document.getElementById('oAddr').value.trim();
+ if(!n||!m||!a){alert('Naam, mobile number aur address lazmi hain.');return}
+ var d=document.getElementById('orderDone');d.style.display='block';
+ d.textContent='✅ Shukriya '+n+'! Aap ka order mil gaya hai (SAMPLE — ye data kahin send nahi hua aur koi dawai deliver nahi hogi).'+(cart.length?' Cart total (SAMPLE): '+fmt(cart.reduce(function(x,p){return x+p.price},0))+'.':'')+' Yaad rahe: prescription wali dawai doctor ki parchi ke baghair nahi milti, aur dawai doctor ke mashware se lein.';};
+render();renderCart();
+</script>
+</body>
+</html>
